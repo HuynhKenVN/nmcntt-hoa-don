@@ -1,0 +1,307 @@
+{
+ "google lens": {
+  "trung_binh": 10.0,
+  "doi_chung": 5.81,
+  "theo_dieu_kien": {
+   "thang": [
+    10.0,
+    3
+   ],
+   "nghieng": [
+    10.0,
+    2
+   ],
+   "loa": [
+    10.0,
+    2
+   ],
+   "toi": [
+    10.0,
+    2
+   ],
+   "mo": [
+    10.0,
+    2
+   ],
+   "xa": [
+    10.0,
+    1
+   ]
+  },
+  "theo_truong": {
+   "ten_cua_hang": [
+    10.0,
+    12
+   ],
+   "dia_chi": [
+    10.0,
+    12
+   ],
+   "ngay": [
+    10.0,
+    12
+   ],
+   "gio": [
+    10.0,
+    12
+   ],
+   "so_hoa_don": [
+    10.0,
+    12
+   ],
+   "tong_tien": [
+    10.0,
+    12
+   ],
+   "mon_hang": [
+    10.0,
+    12
+   ]
+  },
+  "giay_moi_anh": 1.83
+ },
+ "tesseract": {
+  "trung_binh": 8.94,
+  "doi_chung": 5.63,
+  "theo_dieu_kien": {
+   "thang": [
+    9.39,
+    3
+   ],
+   "nghieng": [
+    7.48,
+    2
+   ],
+   "loa": [
+    9.28,
+    2
+   ],
+   "toi": [
+    9.22,
+    2
+   ],
+   "mo": [
+    8.82,
+    2
+   ],
+   "xa": [
+    9.49,
+    1
+   ]
+  },
+  "theo_truong": {
+   "ten_cua_hang": [
+    9.13,
+    12
+   ],
+   "dia_chi": [
+    9.35,
+    12
+   ],
+   "ngay": [
+    9.39,
+    12
+   ],
+   "gio": [
+    9.17,
+    12
+   ],
+   "so_hoa_don": [
+    7.92,
+    12
+   ],
+   "tong_tien": [
+    8.73,
+    12
+   ],
+   "mon_hang": [
+    8.87,
+    12
+   ]
+  },
+  "giay_moi_anh": 1.26
+ },
+ "paddleocr": {
+  "trung_binh": 9.59,
+  "doi_chung": 5.84,
+  "theo_dieu_kien": {
+   "thang": [
+    9.64,
+    3
+   ],
+   "nghieng": [
+    9.61,
+    2
+   ],
+   "loa": [
+    9.63,
+    2
+   ],
+   "toi": [
+    9.63,
+    2
+   ],
+   "mo": [
+    9.43,
+    2
+   ],
+   "xa": [
+    9.58,
+    1
+   ]
+  },
+  "theo_truong": {
+   "ten_cua_hang": [
+    9.23,
+    12
+   ],
+   "dia_chi": [
+    9.14,
+    12
+   ],
+   "ngay": [
+    10.0,
+    12
+   ],
+   "gio": [
+    10.0,
+    12
+   ],
+   "so_hoa_don": [
+    10.0,
+    12
+   ],
+   "tong_tien": [
+    10.0,
+    12
+   ],
+   "mon_hang": [
+    8.76,
+    12
+   ]
+  },
+  "giay_moi_anh": 22.51
+ },
+ "easyocr": {
+  "trung_binh": 9.43,
+  "doi_chung": 5.73,
+  "theo_dieu_kien": {
+   "thang": [
+    9.87,
+    3
+   ],
+   "nghieng": [
+    9.52,
+    2
+   ],
+   "loa": [
+    9.69,
+    2
+   ],
+   "toi": [
+    9.88,
+    2
+   ],
+   "mo": [
+    8.02,
+    2
+   ],
+   "xa": [
+    9.29,
+    1
+   ]
+  },
+  "theo_truong": {
+   "ten_cua_hang": [
+    9.69,
+    12
+   ],
+   "dia_chi": [
+    8.72,
+    12
+   ],
+   "ngay": [
+    10.0,
+    12
+   ],
+   "gio": [
+    9.5,
+    12
+   ],
+   "so_hoa_don": [
+    9.74,
+    12
+   ],
+   "tong_tien": [
+    9.19,
+    12
+   ],
+   "mon_hang": [
+    9.16,
+    12
+   ]
+  },
+  "giay_moi_anh": 4.56
+ },
+ "vietocr": {
+  "trung_binh": 9.78,
+  "doi_chung": 5.74,
+  "theo_dieu_kien": {
+   "thang": [
+    9.92,
+    3
+   ],
+   "nghieng": [
+    9.35,
+    2
+   ],
+   "loa": [
+    9.89,
+    2
+   ],
+   "toi": [
+    9.85,
+    2
+   ],
+   "mo": [
+    9.93,
+    2
+   ],
+   "xa": [
+    9.53,
+    1
+   ]
+  },
+  "theo_truong": {
+   "ten_cua_hang": [
+    9.94,
+    12
+   ],
+   "dia_chi": [
+    9.7,
+    12
+   ],
+   "ngay": [
+    9.92,
+    12
+   ],
+   "gio": [
+    10.0,
+    12
+   ],
+   "so_hoa_don": [
+    9.58,
+    12
+   ],
+   "tong_tien": [
+    9.42,
+    12
+   ],
+   "mon_hang": [
+    9.89,
+    12
+   ]
+  },
+  "giay_moi_anh": 6.85
+ }
+}

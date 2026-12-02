@@ -1,0 +1,3024 @@
+{
+ "easyocr": {
+  "KeyBERT": {
+   "trung_binh": 6.05,
+   "doi_chung": 0.09,
+   "giay_moi_anh": 0.127,
+   "tu_khoa": {
+    "bill01_thang.jpg": [
+     "cà phê mộc lan",
+     "cà phê sữa đá",
+     "mì bơ",
+     "trà đào cam sả",
+     "nguyễn văn cừ tp",
+     "bánh mì",
+     "tỏi",
+     "giá"
+    ],
+    "bill01_nghieng.jpg": [
+     "cà phê mộc lan",
+     "cà phê sữa đá",
+     "mì bơ",
+     "trà đào cam sả",
+     "nguyễn văn cừ tp",
+     "bánh mì",
+     "tỏi",
+     "giá"
+    ],
+    "bill01_loa.jpg": [
+     "cà phê mộc lan",
+     "cà phê sữa đá",
+     "mì bơ",
+     "trà đào cam sả",
+     "nguyễn văn cừ tp",
+     "bánh mì",
+     "tỏi"
+    ],
+    "bill01_toi.jpg": [
+     "cà phê mộc lan",
+     "cà phê sữa đá",
+     "mì bơ",
+     "trà đào",
+     "nguyễn văn cừ tp",
+     "bán hàng",
+     "đào cam sả",
+     "bánh mì"
+    ],
+    "bill02_thang.jpg": [
+     "siêu thị mini",
+     "sữa tươi không",
+     "gà hộp",
+     "lợi phường bến nghé",
+     "gói",
+     "nước suối",
+     "quận tp hcm",
+     "đường"
+    ],
+    "bill02_nghieng.jpg": [
+     "siêu thị mini",
+     "sữa tươi không",
+     "gà hộp",
+     "lợi phường bến nghé",
+     "gói",
+     "nước suối",
+     "quận tp hcm",
+     "đường"
+    ],
+    "bill02_mo.jpg": [
+     "lq phuong ben nehe",
+     "khong duong",
+     "sieu thi mini",
+     "muoc uo",
+     "hao hong",
+     "ihanh coan",
+     "hen bap",
+     "quan"
+    ],
+    "bill02_xa.jpg": [
+     "siêu thị mini",
+     "sữa tươi không dường",
+     "gà hộp",
+     "tỗng tiẻn hàng",
+     "lợỉ phường bến nghé",
+     "trửng gà",
+     "mini hoa",
+     "mi gói háo"
+    ],
+    "bill03_thang.jpg": [
+     "cơm tấm cô ba",
+     "cơm tấm sườn bì",
+     "quán",
+     "bì chả",
+     "biên phủ",
+     "canh khổ qua",
+     "trà",
+     "hcm"
+    ],
+    "bill03_loa.jpg": [
+     "cơm tấm cô ba",
+     "cơm tấm sườn bì",
+     "quán",
+     "bì chả",
+     "biên phủ",
+     "canh khổ qua",
+     "trà",
+     "hcm"
+    ],
+    "bill03_toi.jpg": [
+     "cơm tấm cô ba",
+     "cơm tấm sườn bì",
+     "quán",
+     "bì chả",
+     "biên phủ",
+     "canh khổ qua",
+     "trà",
+     "hcm"
+    ],
+    "bill03_mo.jpg": [
+     "os suon di cha",
+     "conh khoquo",
+     "quy khach",
+     "oien bien phu pe",
+     "ho",
+     "quan",
+     "ba",
+     "com tam"
+    ]
+   }
+  },
+  "YAKE": {
+   "trung_binh": 3.97,
+   "doi_chung": 0.44,
+   "giay_moi_anh": 0.003,
+   "tu_khoa": {
+    "bill01_thang.jpg": [
+     "phê mộc lan",
+     "nguyễn văn",
+     "giá",
+     "phê sữa",
+     "moclan",
+     "trà",
+     "đào",
+     "cam"
+    ],
+    "bill01_nghieng.jpg": [
+     "phê mộc lan",
+     "nguyễn văn",
+     "phê sữa",
+     "moclan",
+     "trà",
+     "đào",
+     "cam"
+    ],
+    "bill01_loa.jpg": [
+     "phê mộc lan",
+     "nguyễn văn",
+     "dgia ttiền",
+     "moclan",
+     "phê sữa",
+     "trà",
+     "đào",
+     "cam"
+    ],
+    "bill01_toi.jpg": [
+     "phê mộc lan",
+     "nguyễn văn",
+     "văn cừ tp hcm",
+     "bán",
+     "giá",
+     "moclan",
+     "phê sữa",
+     "trà"
+    ],
+    "bill02_thang.jpg": [
+     "siêu thị mini hoa",
+     "hoa sen",
+     "nghé",
+     "quận",
+     "hcm",
+     "sữa",
+     "đường",
+     "hạng"
+    ],
+    "bill02_nghieng.jpg": [
+     "siêu thị mini hoa",
+     "hoa sen",
+     "nghé",
+     "quận",
+     "hcm",
+     "sữa",
+     "đường",
+     "hạng"
+    ],
+    "bill02_mo.jpg": [
+     "sieu thi mini hoa",
+     "hoa sen",
+     "phuong ben nehe",
+     "hen",
+     "quan",
+     "hocline"
+    ],
+    "bill02_xa.jpg": [
+     "siêu thị mini hoa",
+     "hoa sen",
+     "dường",
+     "hạng",
+     "nước",
+     "suòi",
+     "trửng",
+     "hộp"
+    ],
+    "bill03_thang.jpg": [
+     "điện biên phủ",
+     "quán cơm tấm",
+     "hcm",
+     "chả",
+     "tấm sườn",
+     "canh",
+     "qua",
+     "trà"
+    ],
+    "bill03_loa.jpg": [
+     "điện biên phủ",
+     "quán cơm tấm",
+     "hcm",
+     "chả",
+     "tấm sườn",
+     "canh",
+     "qua",
+     "trà"
+    ],
+    "bill03_toi.jpg": [
+     "điện biên phủ",
+     "quán cơm tấm",
+     "hcm",
+     "chả",
+     "tấm sườn",
+     "canh",
+     "qua",
+     "trà"
+    ],
+    "bill03_mo.jpg": [
+     "oien bien phu",
+     "quan com",
+     "ngay"
+    ]
+   }
+  },
+  "RAKE": {
+   "trung_binh": 5.66,
+   "doi_chung": 0.0,
+   "giay_moi_anh": 0.0,
+   "tu_khoa": {
+    "bill01_thang.jpg": [
+     "trà đào cam sả",
+     "cà phê sữa đá",
+     "bánh mì bơ tỏi",
+     "cà phê mộc lan",
+     "moclan",
+     "giá"
+    ],
+    "bill01_nghieng.jpg": [
+     "trà đào cam sả",
+     "cà phê sữa đá",
+     "bánh mì bơ tỏi",
+     "cà phê mộc lan",
+     "moclan",
+     "giá"
+    ],
+    "bill01_loa.jpg": [
+     "trà đào cam sả",
+     "cà phê sữa đá",
+     "bánh mì bơ tỏi",
+     "cà phê mộc lan",
+     "dgia ttiền",
+     "moclan"
+    ],
+    "bill01_toi.jpg": [
+     "trà đào cam sả",
+     "cà phê sữa đá",
+     "bánh mì bơ tỏi",
+     "cà phê mộc lan",
+     "bán hàng",
+     "moclan",
+     "giá"
+    ],
+    "bill02_thang.jpg": [
+     "sữa tươi không đường",
+     "mì gói hảo hạng",
+     "trứng gà hộp",
+     "quận tp hcm",
+     "nước suối"
+    ],
+    "bill02_nghieng.jpg": [
+     "sữa tươi không đường",
+     "mì gói hảo hạng",
+     "trứng gà hộp",
+     "quận tp hcm",
+     "nước suối"
+    ],
+    "bill02_mo.jpg": [
+     "svo tưoi khong duong",
+     "quan ip hcx",
+     "phieu thanh toan",
+     "ng tlen hang",
+     "trung hop",
+     "muoc uo",
+     "ihanh coan",
+     "hen pat"
+    ],
+    "bill02_xa.jpg": [
+     "sữa tươi không dường",
+     "mi gói háo hạng",
+     "tỗng tiẻn hàng",
+     "trửng gà hộp",
+     "tỉền mặt",
+     "nước suòi",
+     "sô",
+     "quàn"
+    ],
+    "bill03_thang.jpg": [
+     "điện biên phủ",
+     "canh khổ qua",
+     "trà đá",
+     "tp hcm"
+    ],
+    "bill03_loa.jpg": [
+     "điện biên phủ",
+     "canh khổ qua",
+     "trà đá",
+     "tp hcm"
+    ],
+    "bill03_toi.jpg": [
+     "điện biên phủ",
+     "canh khổ qua",
+     "trà đá",
+     "tp hcm"
+    ],
+    "bill03_mo.jpg": [
+     "os suon di cha",
+     "oien bien phu pe",
+     "quan com tam",
+     "men quy khach",
+     "ip hca",
+     "conh khoquo",
+     "ong",
+     "ngay"
+    ]
+   }
+  },
+  "TF-IDF": {
+   "trung_binh": 5.83,
+   "doi_chung": 0.0,
+   "giay_moi_anh": 0.002,
+   "tu_khoa": {
+    "bill01_thang.jpg": [
+     "lan",
+     "moclan",
+     "giá",
+     "cà phê",
+     "phê mộc",
+     "phê sữa đá",
+     "bánh mì bơ tỏi",
+     "trà đào cam sả"
+    ],
+    "bill01_nghieng.jpg": [
+     "lan",
+     "moclan",
+     "giá",
+     "cà phê",
+     "phê mộc",
+     "phê sữa đá",
+     "bánh mì bơ tỏi",
+     "trà đào cam sả"
+    ],
+    "bill01_loa.jpg": [
+     "lan",
+     "moclan",
+     "dgia ttiền",
+     "cà phê",
+     "phê mộc",
+     "phê sữa đá",
+     "bánh mì bơ tỏi",
+     "trà đào cam sả"
+    ],
+    "bill01_toi.jpg": [
+     "lan",
+     "moclan",
+     "giá",
+     "bán hàng",
+     "cà phê",
+     "phê mộc",
+     "phê sữa đá",
+     "bánh mì bơ tỏi"
+    ],
+    "bill02_thang.jpg": [
+     "nước suối",
+     "trứng gà hộp",
+     "quận tp hcm",
+     "sữa tươi không đường",
+     "mì gói hảo hạng",
+     "lợi phường bến nghé",
+     "siêu thị mini hoa",
+     "hoa sen"
+    ],
+    "bill02_nghieng.jpg": [
+     "nước suối",
+     "trứng gà hộp",
+     "quận tp hcm",
+     "sữa tươi không đường",
+     "mì gói hảo hạng",
+     "lợi phường bến nghé",
+     "siêu thị mini hoa",
+     "hoa sen"
+    ],
+    "bill02_mo.jpg": [
+     "hen",
+     "hocline",
+     "tra",
+     "xin",
+     "bap",
+     "pat",
+     "ihanh coan",
+     "trung hop"
+    ],
+    "bill02_xa.jpg": [
+     "quàn",
+     "hcm",
+     "sô",
+     "nước suòi",
+     "tỉền mặt",
+     "tỗng tiẻn hàng",
+     "trửng gà hộp",
+     "sữa tươi không dường"
+    ],
+    "bill03_thang.jpg": [
+     "tp hcm",
+     "trà đá",
+     "cơm tấm",
+     "điện biên phủ",
+     "canh khổ qua",
+     "tấm sườn bì chả",
+     "tấm cô ba",
+     "quán cơm"
+    ],
+    "bill03_loa.jpg": [
+     "tp hcm",
+     "trà đá",
+     "cơm tấm",
+     "điện biên phủ",
+     "canh khổ qua",
+     "tấm sườn bì chả",
+     "tấm cô ba",
+     "quán cơm"
+    ],
+    "bill03_toi.jpg": [
+     "tp hcm",
+     "trà đá",
+     "cơm tấm",
+     "điện biên phủ",
+     "canh khổ qua",
+     "tấm sườn bì chả",
+     "tấm cô ba",
+     "quán cơm"
+    ],
+    "bill03_mo.jpg": [
+     "ong",
+     "ba",
+     "ngay",
+     "don",
+     "hoa",
+     "ira",
+     "ho",
+     "conh khoquo"
+    ]
+   }
+  },
+  "TextRank": {
+   "trung_binh": 6.4,
+   "doi_chung": 0.0,
+   "giay_moi_anh": 0.002,
+   "tu_khoa": {
+    "bill01_thang.jpg": [
+     "cà phê mộc lan",
+     "cà phê sữa đá",
+     "nguyễn văn cừ tp",
+     "trà đào cam sả",
+     "bánh mì bơ tỏi",
+     "tp hcm",
+     "moclan",
+     "giá"
+    ],
+    "bill01_nghieng.jpg": [
+     "cà phê mộc lan",
+     "cà phê sữa đá",
+     "nguyễn văn cừ tp",
+     "trà đào cam sả",
+     "bánh mì bơ tỏi",
+     "tp hcm",
+     "moclan",
+     "giá"
+    ],
+    "bill01_loa.jpg": [
+     "cà phê mộc lan",
+     "cà phê sữa đá",
+     "nguyễn văn cừ tp",
+     "trà đào cam sả",
+     "bánh mì bơ tỏi",
+     "dgia ttiền",
+     "tp hcm",
+     "moclan"
+    ],
+    "bill01_toi.jpg": [
+     "cà phê mộc lan",
+     "cà phê sữa đá",
+     "nguyễn văn cừ tp",
+     "trà đào cam sả",
+     "bánh mì bơ tỏi",
+     "bán hàng",
+     "tp hcm",
+     "moclan"
+    ],
+    "bill02_thang.jpg": [
+     "lợi phường bến nghé",
+     "siêu thị mini hoa",
+     "sữa tươi không đường",
+     "mì gói hảo hạng",
+     "trứng gà hộp",
+     "quận tp hcm",
+     "nước suối",
+     "hoa sen"
+    ],
+    "bill02_nghieng.jpg": [
+     "lợi phường bến nghé",
+     "siêu thị mini hoa",
+     "sữa tươi không đường",
+     "mì gói hảo hạng",
+     "trứng gà hộp",
+     "quận tp hcm",
+     "nước suối",
+     "hoa sen"
+    ],
+    "bill02_mo.jpg": [
+     "lq phuong ben nehe",
+     "sieu thi mini hoa",
+     "svo tưoi khong duong",
+     "phieu thanh toan",
+     "ng tlen hang",
+     "quan ip hcx",
+     "hen pat",
+     "hen bap"
+    ],
+    "bill02_xa.jpg": [
+     "lợỉ phường bến nghé",
+     "siêu thị mini hoa",
+     "sữa tươi không dường",
+     "mi gói háo hạng",
+     "tỗng tiẻn hàng",
+     "trửng gà hộp",
+     "nước suòi",
+     "tỉền mặt"
+    ],
+    "bill03_thang.jpg": [
+     "cơm tấm sườn bì",
+     "cơm tấm cô",
+     "điện biên phủ",
+     "canh khổ qua",
+     "tp hcm",
+     "trà đá",
+     "quán cơm",
+     "bì chả"
+    ],
+    "bill03_loa.jpg": [
+     "cơm tấm sườn bì",
+     "cơm tấm cô",
+     "điện biên phủ",
+     "canh khổ qua",
+     "tp hcm",
+     "trà đá",
+     "quán cơm",
+     "bì chả"
+    ],
+    "bill03_toi.jpg": [
+     "cơm tấm sườn bì",
+     "cơm tấm cô",
+     "điện biên phủ",
+     "canh khổ qua",
+     "tp hcm",
+     "trà đá",
+     "quán cơm",
+     "bì chả"
+    ],
+    "bill03_mo.jpg": [
+     "oien bien phu pe",
+     "os suon di cha",
+     "men quy khach",
+     "quan com tam",
+     "conh khoquo",
+     "ip hca",
+     "ngay",
+     "hoa"
+    ]
+   }
+  }
+ },
+ "google-lens": {
+  "KeyBERT": {
+   "trung_binh": 6.94,
+   "doi_chung": 0.0,
+   "giay_moi_anh": 0.117,
+   "tu_khoa": {
+    "bill01_thang.jpg": [
+     "cà phê mộc lan",
+     "cà phê sữa đá",
+     "mì bơ",
+     "trà đào cam sả",
+     "bơ tỏi",
+     "nguyễn văn cừ tp",
+     "bánh mì"
+    ],
+    "bill01_nghieng.jpg": [
+     "cà phê mộc lan",
+     "cà phê sữa đá",
+     "mì bơ",
+     "trà đào cam sả",
+     "bơ tỏi",
+     "nguyễn văn cừ tp",
+     "bánh mì"
+    ],
+    "bill01_loa.jpg": [
+     "cà phê mộc lan",
+     "cà phê sữa đá",
+     "mì bơ",
+     "trà đào cam sả",
+     "bơ tỏi",
+     "nguyễn văn cừ tp",
+     "bánh mì"
+    ],
+    "bill01_toi.jpg": [
+     "cà phê mộc lan",
+     "cà phê sữa đá",
+     "mì bơ",
+     "trà đào cam sả",
+     "bơ tỏi",
+     "nguyễn văn cừ tp",
+     "bánh mì"
+    ],
+    "bill02_thang.jpg": [
+     "siêu thị mini",
+     "sữa tươi không",
+     "gà hộp",
+     "lợi phường bến nghé",
+     "gói",
+     "nước suối",
+     "quận tp hcm",
+     "đường"
+    ],
+    "bill02_nghieng.jpg": [
+     "siêu thị mini",
+     "sữa tươi không",
+     "gà hộp",
+     "lợi phường bến nghé",
+     "gói",
+     "nước suối",
+     "quận tp hcm",
+     "đường"
+    ],
+    "bill02_mo.jpg": [
+     "siêu thị mini",
+     "sữa tươi không",
+     "gà hộp",
+     "lợi phường bến nghé",
+     "gói",
+     "nước suối",
+     "quận tp hcm",
+     "đường"
+    ],
+    "bill02_xa.jpg": [
+     "siêu thị mini",
+     "sữa tươi không",
+     "gà hộp",
+     "lợi phường bến nghé",
+     "gói",
+     "nước suối",
+     "quận tp hcm",
+     "đường"
+    ],
+    "bill03_thang.jpg": [
+     "cơm tấm cô ba",
+     "cơm tấm sườn bì",
+     "quán",
+     "bì chả",
+     "biên phủ",
+     "canh khổ qua",
+     "trà",
+     "hcm"
+    ],
+    "bill03_loa.jpg": [
+     "cơm tấm cô ba",
+     "cơm tấm sườn bì",
+     "quán",
+     "bì chả",
+     "biên phủ",
+     "canh khổ qua",
+     "trà",
+     "hcm"
+    ],
+    "bill03_toi.jpg": [
+     "cơm tấm cô ba",
+     "cơm tấm sườn bì",
+     "quán",
+     "bì chả",
+     "biên phủ",
+     "canh khổ qua",
+     "trà",
+     "hcm"
+    ],
+    "bill03_mo.jpg": [
+     "cơm tấm cô ba",
+     "cơm tấm sườn bì",
+     "quán",
+     "bì chả",
+     "biên phủ",
+     "canh khổ qua",
+     "trà",
+     "hcm"
+    ]
+   }
+  },
+  "YAKE": {
+   "trung_binh": 4.08,
+   "doi_chung": 0.43,
+   "giay_moi_anh": 0.003,
+   "tu_khoa": {
+    "bill01_thang.jpg": [
+     "phê mộc lan",
+     "nguyễn văn",
+     "phê sữa",
+     "moclan",
+     "trà",
+     "đào",
+     "cam",
+     "bánh"
+    ],
+    "bill01_nghieng.jpg": [
+     "phê mộc lan",
+     "nguyễn văn",
+     "phê sữa",
+     "moclan",
+     "trà",
+     "đào",
+     "cam",
+     "bánh"
+    ],
+    "bill01_loa.jpg": [
+     "phê mộc lan",
+     "nguyễn văn",
+     "phê sữa",
+     "moclan",
+     "trà",
+     "đào",
+     "cam",
+     "bánh"
+    ],
+    "bill01_toi.jpg": [
+     "phê mộc lan",
+     "nguyễn văn",
+     "phê sữa",
+     "moclan",
+     "trà",
+     "đào",
+     "cam",
+     "bánh"
+    ],
+    "bill02_thang.jpg": [
+     "siêu thị mini hoa",
+     "hoa sen",
+     "nghé",
+     "quận",
+     "hcm",
+     "sữa",
+     "đường",
+     "hạng"
+    ],
+    "bill02_nghieng.jpg": [
+     "siêu thị mini hoa",
+     "hoa sen",
+     "nghé",
+     "quận",
+     "hcm",
+     "sữa",
+     "đường",
+     "hạng"
+    ],
+    "bill02_mo.jpg": [
+     "siêu thị mini hoa",
+     "hoa sen",
+     "nghé",
+     "quận",
+     "hcm",
+     "sữa",
+     "đường",
+     "hạng"
+    ],
+    "bill02_xa.jpg": [
+     "siêu thị mini hoa",
+     "hoa sen",
+     "nghé",
+     "quận",
+     "hcm",
+     "sữa",
+     "đường",
+     "hạng"
+    ],
+    "bill03_thang.jpg": [
+     "điện biên phủ",
+     "quán cơm tấm",
+     "hcm",
+     "chả",
+     "tấm sườn",
+     "canh",
+     "qua",
+     "trà"
+    ],
+    "bill03_loa.jpg": [
+     "điện biên phủ",
+     "quán cơm tấm",
+     "hcm",
+     "chả",
+     "tấm sườn",
+     "canh",
+     "qua",
+     "trà"
+    ],
+    "bill03_toi.jpg": [
+     "điện biên phủ",
+     "quán cơm tấm",
+     "hcm",
+     "chả",
+     "tấm sườn",
+     "canh",
+     "qua",
+     "trà"
+    ],
+    "bill03_mo.jpg": [
+     "điện biên phủ",
+     "quán cơm tấm",
+     "hcm",
+     "chả",
+     "tấm sườn",
+     "canh",
+     "qua",
+     "trà"
+    ]
+   }
+  },
+  "RAKE": {
+   "trung_binh": 6.71,
+   "doi_chung": 0.0,
+   "giay_moi_anh": 0.0,
+   "tu_khoa": {
+    "bill01_thang.jpg": [
+     "trà đào cam sả",
+     "cà phê sữa đá",
+     "bánh mì bơ tỏi",
+     "cà phê mộc lan",
+     "moclan"
+    ],
+    "bill01_nghieng.jpg": [
+     "trà đào cam sả",
+     "cà phê sữa đá",
+     "bánh mì bơ tỏi",
+     "cà phê mộc lan",
+     "moclan"
+    ],
+    "bill01_loa.jpg": [
+     "trà đào cam sả",
+     "cà phê sữa đá",
+     "bánh mì bơ tỏi",
+     "cà phê mộc lan",
+     "moclan"
+    ],
+    "bill01_toi.jpg": [
+     "trà đào cam sả",
+     "cà phê sữa đá",
+     "bánh mì bơ tỏi",
+     "cà phê mộc lan",
+     "moclan"
+    ],
+    "bill02_thang.jpg": [
+     "sữa tươi không đường",
+     "mì gói hảo hạng",
+     "trứng gà hộp",
+     "quận tp hcm",
+     "nước suối"
+    ],
+    "bill02_nghieng.jpg": [
+     "sữa tươi không đường",
+     "mì gói hảo hạng",
+     "trứng gà hộp",
+     "quận tp hcm",
+     "nước suối"
+    ],
+    "bill02_mo.jpg": [
+     "sữa tươi không đường",
+     "mì gói hảo hạng",
+     "trứng gà hộp",
+     "quận tp hcm",
+     "nước suối"
+    ],
+    "bill02_xa.jpg": [
+     "sữa tươi không đường",
+     "mì gói hảo hạng",
+     "trứng gà hộp",
+     "quận tp hcm",
+     "nước suối"
+    ],
+    "bill03_thang.jpg": [
+     "điện biên phủ",
+     "canh khổ qua",
+     "trà đá",
+     "tp hcm"
+    ],
+    "bill03_loa.jpg": [
+     "điện biên phủ",
+     "canh khổ qua",
+     "trà đá",
+     "tp hcm"
+    ],
+    "bill03_toi.jpg": [
+     "điện biên phủ",
+     "canh khổ qua",
+     "trà đá",
+     "tp hcm"
+    ],
+    "bill03_mo.jpg": [
+     "điện biên phủ",
+     "canh khổ qua",
+     "trà đá",
+     "tp hcm"
+    ]
+   }
+  },
+  "TF-IDF": {
+   "trung_binh": 7.57,
+   "doi_chung": 0.0,
+   "giay_moi_anh": 0.002,
+   "tu_khoa": {
+    "bill01_thang.jpg": [
+     "lan",
+     "moclan",
+     "cà phê",
+     "phê mộc",
+     "phê sữa đá",
+     "bánh mì bơ tỏi",
+     "trà đào cam sả",
+     "nguyễn văn cừ tp"
+    ],
+    "bill01_nghieng.jpg": [
+     "lan",
+     "moclan",
+     "cà phê",
+     "phê mộc",
+     "phê sữa đá",
+     "bánh mì bơ tỏi",
+     "trà đào cam sả",
+     "nguyễn văn cừ tp"
+    ],
+    "bill01_loa.jpg": [
+     "lan",
+     "moclan",
+     "cà phê",
+     "phê mộc",
+     "phê sữa đá",
+     "bánh mì bơ tỏi",
+     "trà đào cam sả",
+     "nguyễn văn cừ tp"
+    ],
+    "bill01_toi.jpg": [
+     "lan",
+     "moclan",
+     "cà phê",
+     "phê mộc",
+     "phê sữa đá",
+     "bánh mì bơ tỏi",
+     "trà đào cam sả",
+     "nguyễn văn cừ tp"
+    ],
+    "bill02_thang.jpg": [
+     "nước suối",
+     "trứng gà hộp",
+     "quận tp hcm",
+     "sữa tươi không đường",
+     "mì gói hảo hạng",
+     "lợi phường bến nghé",
+     "siêu thị mini hoa",
+     "hoa sen"
+    ],
+    "bill02_nghieng.jpg": [
+     "nước suối",
+     "trứng gà hộp",
+     "quận tp hcm",
+     "sữa tươi không đường",
+     "mì gói hảo hạng",
+     "lợi phường bến nghé",
+     "siêu thị mini hoa",
+     "hoa sen"
+    ],
+    "bill02_mo.jpg": [
+     "nước suối",
+     "trứng gà hộp",
+     "quận tp hcm",
+     "sữa tươi không đường",
+     "mì gói hảo hạng",
+     "lợi phường bến nghé",
+     "siêu thị mini hoa",
+     "hoa sen"
+    ],
+    "bill02_xa.jpg": [
+     "nước suối",
+     "trứng gà hộp",
+     "quận tp hcm",
+     "sữa tươi không đường",
+     "mì gói hảo hạng",
+     "lợi phường bến nghé",
+     "siêu thị mini hoa",
+     "hoa sen"
+    ],
+    "bill03_thang.jpg": [
+     "tp hcm",
+     "trà đá",
+     "cơm tấm",
+     "điện biên phủ",
+     "canh khổ qua",
+     "tấm sườn bì chả",
+     "tấm cô ba",
+     "quán cơm"
+    ],
+    "bill03_loa.jpg": [
+     "tp hcm",
+     "trà đá",
+     "cơm tấm",
+     "điện biên phủ",
+     "canh khổ qua",
+     "tấm sườn bì chả",
+     "tấm cô ba",
+     "quán cơm"
+    ],
+    "bill03_toi.jpg": [
+     "tp hcm",
+     "trà đá",
+     "cơm tấm",
+     "điện biên phủ",
+     "canh khổ qua",
+     "tấm sườn bì chả",
+     "tấm cô ba",
+     "quán cơm"
+    ],
+    "bill03_mo.jpg": [
+     "tp hcm",
+     "trà đá",
+     "cơm tấm",
+     "điện biên phủ",
+     "canh khổ qua",
+     "tấm sườn bì chả",
+     "tấm cô ba",
+     "quán cơm"
+    ]
+   }
+  },
+  "TextRank": {
+   "trung_binh": 7.56,
+   "doi_chung": 0.0,
+   "giay_moi_anh": 0.002,
+   "tu_khoa": {
+    "bill01_thang.jpg": [
+     "cà phê mộc lan",
+     "cà phê sữa đá",
+     "nguyễn văn cừ tp",
+     "trà đào cam sả",
+     "bánh mì bơ tỏi",
+     "tp hcm",
+     "moclan"
+    ],
+    "bill01_nghieng.jpg": [
+     "cà phê mộc lan",
+     "cà phê sữa đá",
+     "nguyễn văn cừ tp",
+     "trà đào cam sả",
+     "bánh mì bơ tỏi",
+     "tp hcm",
+     "moclan"
+    ],
+    "bill01_loa.jpg": [
+     "cà phê mộc lan",
+     "cà phê sữa đá",
+     "nguyễn văn cừ tp",
+     "trà đào cam sả",
+     "bánh mì bơ tỏi",
+     "tp hcm",
+     "moclan"
+    ],
+    "bill01_toi.jpg": [
+     "cà phê mộc lan",
+     "cà phê sữa đá",
+     "nguyễn văn cừ tp",
+     "trà đào cam sả",
+     "bánh mì bơ tỏi",
+     "tp hcm",
+     "moclan"
+    ],
+    "bill02_thang.jpg": [
+     "lợi phường bến nghé",
+     "siêu thị mini hoa",
+     "sữa tươi không đường",
+     "mì gói hảo hạng",
+     "trứng gà hộp",
+     "quận tp hcm",
+     "nước suối",
+     "hoa sen"
+    ],
+    "bill02_nghieng.jpg": [
+     "lợi phường bến nghé",
+     "siêu thị mini hoa",
+     "sữa tươi không đường",
+     "mì gói hảo hạng",
+     "trứng gà hộp",
+     "quận tp hcm",
+     "nước suối",
+     "hoa sen"
+    ],
+    "bill02_mo.jpg": [
+     "lợi phường bến nghé",
+     "siêu thị mini hoa",
+     "sữa tươi không đường",
+     "mì gói hảo hạng",
+     "trứng gà hộp",
+     "quận tp hcm",
+     "nước suối",
+     "hoa sen"
+    ],
+    "bill02_xa.jpg": [
+     "lợi phường bến nghé",
+     "siêu thị mini hoa",
+     "sữa tươi không đường",
+     "mì gói hảo hạng",
+     "trứng gà hộp",
+     "quận tp hcm",
+     "nước suối",
+     "hoa sen"
+    ],
+    "bill03_thang.jpg": [
+     "cơm tấm sườn bì",
+     "cơm tấm cô",
+     "điện biên phủ",
+     "canh khổ qua",
+     "tp hcm",
+     "trà đá",
+     "quán cơm",
+     "bì chả"
+    ],
+    "bill03_loa.jpg": [
+     "cơm tấm sườn bì",
+     "cơm tấm cô",
+     "điện biên phủ",
+     "canh khổ qua",
+     "tp hcm",
+     "trà đá",
+     "quán cơm",
+     "bì chả"
+    ],
+    "bill03_toi.jpg": [
+     "cơm tấm sườn bì",
+     "cơm tấm cô",
+     "điện biên phủ",
+     "canh khổ qua",
+     "tp hcm",
+     "trà đá",
+     "quán cơm",
+     "bì chả"
+    ],
+    "bill03_mo.jpg": [
+     "cơm tấm sườn bì",
+     "cơm tấm cô",
+     "điện biên phủ",
+     "canh khổ qua",
+     "tp hcm",
+     "trà đá",
+     "quán cơm",
+     "bì chả"
+    ]
+   }
+  }
+ },
+ "paddleocr": {
+  "KeyBERT": {
+   "trung_binh": 4.47,
+   "doi_chung": 0.0,
+   "giay_moi_anh": 0.163,
+   "tu_khoa": {
+    "bill01_thang.jpg": [
+     "nguyn vǎn tp hcm",
+     "cà phê sa",
+     "phê môc lan",
+     "tng cng",
+     "tiên tha",
+     "hóa đon",
+     "cám ơn",
+     "trà đào cam"
+    ],
+    "bill01_nghieng.jpg": [
+     "nguyn vǎn cù tp",
+     "cà phê sa",
+     "mì bo tòi",
+     "tng cng",
+     "cà phê môc lan",
+     "tiên tha",
+     "hcm",
+     "cám ơn"
+    ],
+    "bill01_loa.jpg": [
+     "nguyn vǎn tp hcm",
+     "cà phê sa",
+     "phê môc lan",
+     "tng cng",
+     "tiên tha",
+     "mì bo tói",
+     "cám ơn",
+     "trà đào cam"
+    ],
+    "bill01_toi.jpg": [
+     "nguyn vǎn tp hcm",
+     "phê sa",
+     "tng cng",
+     "tiên tha",
+     "phê môc lan",
+     "mì bo tói",
+     "trà đào cam sá",
+     "dt"
+    ],
+    "bill02_thang.jpg": [
+     "thi mini hoa sen",
+     "lê li phưng bn",
+     "mì gói hào hng",
+     "xin cm ơn",
+     "sa tươi",
+     "hn gp li",
+     "trng gà hp",
+     "tp hcm"
+    ],
+    "bill02_nghieng.jpg": [
+     "thi mini hoa sen",
+     "lê li phưng bn",
+     "mì gói hào hng",
+     "xin",
+     "sa tươi không",
+     "hn gp li",
+     "trúng gà hp",
+     "qun tp"
+    ],
+    "bill02_mo.jpg": [
+     "mini hoa sen",
+     "phuàng bén nghé",
+     "lê li phuàng",
+     "siêu thi mini",
+     "σn và hęn gǎp",
+     "tóng tièn hàng",
+     "migói hào hang",
+     "qun tp hcm"
+    ],
+    "bill02_xa.jpg": [
+     "hęn gǎp li",
+     "mini hoa sen",
+     "mì gói hào hng",
+     "lê li phưòng",
+     "tươi không đưng",
+     "tièn mǎt",
+     "xin",
+     "thi mini"
+    ],
+    "bill03_thang.jpg": [
+     "com tãm cô",
+     "hn gǎp li",
+     "tong cong",
+     "canh kh qua",
+     "cơm tâm",
+     "bì chà",
+     "tp hcm",
+     "quán com"
+    ],
+    "bill03_loa.jpg": [
+     "com tãm cô",
+     "tp hcm",
+     "tông cong",
+     "chà",
+     "canh kh qua",
+     "hn gp li",
+     "quán com",
+     "phú"
+    ],
+    "bill03_toi.jpg": [
+     "com tâm cô ba",
+     "hn gǎp li",
+     "bì chà",
+     "tp hcm",
+     "kh qua",
+     "com tm sưn",
+     "tng công",
+     "quán com"
+    ],
+    "bill03_mo.jpg": [
+     "com tám cô",
+     "hęn gǎp li",
+     "comtám suòn bì chà",
+     "tóng cong",
+     "cô ba",
+     "tp hcm",
+     "quán com",
+     "phú"
+    ]
+   }
+  },
+  "YAKE": {
+   "trung_binh": 3.68,
+   "doi_chung": 0.0,
+   "giay_moi_anh": 0.006,
+   "tu_khoa": {
+    "bill01_thang.jpg": [
+     "phê môc lan",
+     "hóa đon bán hàng",
+     "tiên",
+     "nguyn vǎn"
+    ],
+    "bill01_nghieng.jpg": [
+     "phê môc lan",
+     "hóa don bán hàng",
+     "tiên",
+     "nguyn vǎn"
+    ],
+    "bill01_loa.jpg": [
+     "phê môc lan",
+     "hóa don bán hàng",
+     "tiên",
+     "nguyn vǎn"
+    ],
+    "bill01_toi.jpg": [
+     "phê môc lan",
+     "tiên",
+     "nguyn vǎn",
+     "hóa don bán",
+     "tng cng",
+     "bánh mì bo tói"
+    ],
+    "bill02_thang.jpg": [
+     "siêu thi mini hoa",
+     "hoa sen",
+     "phưng bn nghé",
+     "tiên",
+     "qun",
+     "đưòng",
+     "hng",
+     "nưc"
+    ],
+    "bill02_nghieng.jpg": [
+     "siêu thi mini hoa",
+     "hoa sen",
+     "phưng bn nghé",
+     "tiên",
+     "qun",
+     "đưòng",
+     "hng",
+     "nưc sui"
+    ],
+    "bill02_mo.jpg": [
+     "siêu thi mini hoa",
+     "hoa sen",
+     "phuàng bén nghé",
+     "tièn",
+     "qun",
+     "đuàng"
+    ],
+    "bill02_xa.jpg": [
+     "thi mini hoa sen",
+     "siêu thi",
+     "phưòng bén nghé",
+     "tièn",
+     "qun",
+     "đưng"
+    ],
+    "bill03_thang.jpg": [
+     "quán com tãm",
+     "đin biên phú",
+     "hcm",
+     "hóa",
+     "chà",
+     "canh",
+     "qua",
+     "trà"
+    ],
+    "bill03_loa.jpg": [
+     "đin biên phú",
+     "quán com tãm",
+     "hóa don",
+     "hcm",
+     "chà",
+     "canh",
+     "qua",
+     "trà"
+    ],
+    "bill03_toi.jpg": [
+     "đin biên phú",
+     "quán com tâm",
+     "hcm",
+     "canh kh qua",
+     "hóa",
+     "chà",
+     "trà",
+     "công"
+    ],
+    "bill03_mo.jpg": [
+     "quán com tám",
+     "diên biên phú",
+     "hcm",
+     "hóa",
+     "don",
+     "chà",
+     "canh",
+     "qua"
+    ]
+   }
+  },
+  "RAKE": {
+   "trung_binh": 4.48,
+   "doi_chung": 0.0,
+   "giay_moi_anh": 0.0,
+   "tu_khoa": {
+    "bill01_thang.jpg": [
+     "trà đào cam sá",
+     "nguyn vǎn tp hcm",
+     "hóa đon bán hàng",
+     "cà phê sa đá",
+     "bánh mì bơ tói",
+     "cà phê môc lan",
+     "tng cng",
+     "cám ơn"
+    ],
+    "bill01_nghieng.jpg": [
+     "trà đào cam sá",
+     "hóa don bán hàng",
+     "cà phê sa đá",
+     "bánh mì bo tòi",
+     "cà phê môc lan",
+     "tng cng",
+     "cám ơn",
+     "tiên tha"
+    ],
+    "bill01_loa.jpg": [
+     "trà đào cam sá",
+     "nguyn vǎn tp hcm",
+     "hóa don bán hàng",
+     "cà phê sa đá",
+     "bánh mì bo tói",
+     "cà phê môc lan",
+     "tng cng",
+     "cám ơn"
+    ],
+    "bill01_toi.jpg": [
+     "trà đào cam sá",
+     "nguyn vǎn tp hcm",
+     "hóa don bán hàng",
+     "cà phê sa đá",
+     "bánh mì bo tói",
+     "cà phê môc lan",
+     "tiên khách đua",
+     "tng cng"
+    ],
+    "bill02_thang.jpg": [
+     "sa tươi không đưòng",
+     "mì gói hào hng",
+     "xin cm ơn",
+     "trng gà hp",
+     "qun tp hcm",
+     "tng tiên hàng",
+     "hn gp li",
+     "trà li"
+    ],
+    "bill02_nghieng.jpg": [
+     "sa tươi không đưòng",
+     "mì gói hào hng",
+     "xin cm ơn",
+     "trúng gà hp",
+     "qun tp hcm",
+     "tng tiên hàng",
+     "hn gp li",
+     "trà li"
+    ],
+    "bill02_mo.jpg": [
+     "sūa tugi không đuàng",
+     "xin càm σn",
+     "trúng gà hp",
+     "qun tp hcm",
+     "migói hào hang",
+     "tóng tièn hàng",
+     "hęn gǎp li",
+     "trà li"
+    ],
+    "bill02_xa.jpg": [
+     "sǔa tươi không đưng",
+     "mì gói hào hng",
+     "xin cám ơn",
+     "trúng gà hōp",
+     "qun tp hcm",
+     "tóng tièn hàng",
+     "hęn gǎp li",
+     "trà li"
+    ],
+    "bill03_thang.jpg": [
+     "đin biên phú",
+     "hn gǎp li",
+     "canh kh qua",
+     "trà đá",
+     "tp hcm",
+     "tong cong",
+     "hóa đon"
+    ],
+    "bill03_loa.jpg": [
+     "đin biên phú",
+     "hn gp li",
+     "canh kh qua",
+     "tông cong",
+     "trà đá",
+     "tp hcm",
+     "hóa don",
+     "sô"
+    ],
+    "bill03_toi.jpg": [
+     "đin biên phú",
+     "hn gǎp li",
+     "canh kh qua",
+     "trà đá",
+     "tp hcm",
+     "tng công",
+     "hóa don"
+    ],
+    "bill03_mo.jpg": [
+     "comtám suòn bì chà",
+     "hęn gǎp li",
+     "diên biên phú",
+     "canh khó qua",
+     "tóng cong",
+     "trà dá",
+     "tp hcm",
+     "hóa don"
+    ]
+   }
+  },
+  "TF-IDF": {
+   "trung_binh": 1.33,
+   "doi_chung": 0.0,
+   "giay_moi_anh": 0.002,
+   "tu_khoa": {
+    "bill01_thang.jpg": [
+     "tiên",
+     "lan",
+     "moclan",
+     "giò",
+     "dt",
+     "sồ",
+     "tha",
+     "tng cng"
+    ],
+    "bill01_nghieng.jpg": [
+     "tiên",
+     "lan",
+     "moclan",
+     "giò",
+     "dt",
+     "sồ",
+     "tha",
+     "tng cng"
+    ],
+    "bill01_loa.jpg": [
+     "tiên",
+     "lan",
+     "moclan",
+     "giá",
+     "giò",
+     "dt",
+     "sồ",
+     "tha"
+    ],
+    "bill01_toi.jpg": [
+     "tiên",
+     "lan",
+     "moclan",
+     "cám",
+     "giá",
+     "dt",
+     "gi",
+     "tha"
+    ],
+    "bill02_thang.jpg": [
+     "phiêu",
+     "ső",
+     "li",
+     "tiên",
+     "trà",
+     "mt",
+     "giàm giá",
+     "nưc sui"
+    ],
+    "bill02_nghieng.jpg": [
+     "phiêu",
+     "ső",
+     "li",
+     "tiên",
+     "trà",
+     "mt",
+     "giàm giá",
+     "nưc sui"
+    ],
+    "bill02_mo.jpg": [
+     "phiéu",
+     "só",
+     "li",
+     "tièn",
+     "trà",
+     "mět",
+     "giám giá",
+     "nuc suói"
+    ],
+    "bill02_xa.jpg": [
+     "phiéu",
+     "ső",
+     "li",
+     "tièn",
+     "trà",
+     "mǎt",
+     "nuóc suői",
+     "giàm giá"
+    ],
+    "bill03_thang.jpg": [
+     "tong cong",
+     "hóa đon",
+     "tp hcm",
+     "trà đá",
+     "đin biên phú",
+     "canh kh qua",
+     "hn gǎp li",
+     "cơm tâm sưòn bì"
+    ],
+    "bill03_loa.jpg": [
+     "sô",
+     "tông cong",
+     "hóa don",
+     "tp hcm",
+     "trà đá",
+     "com",
+     "đin biên phú",
+     "canh kh qua"
+    ],
+    "bill03_toi.jpg": [
+     "tng công",
+     "hóa don",
+     "tp hcm",
+     "trà đá",
+     "com",
+     "đin biên phú",
+     "canh kh qua",
+     "hn gǎp li"
+    ],
+    "bill03_mo.jpg": [
+     "só",
+     "tóng cong",
+     "hóa don",
+     "tp hcm",
+     "trà dá",
+     "diên biên phú",
+     "canh khó qua",
+     "hęn gǎp li"
+    ]
+   }
+  },
+  "TextRank": {
+   "trung_binh": 5.27,
+   "doi_chung": 0.0,
+   "giay_moi_anh": 0.002,
+   "tu_khoa": {
+    "bill01_thang.jpg": [
+     "cà phê môc lan",
+     "cà phê sa đá",
+     "nguyn vǎn tp hcm",
+     "hóa đon bán hàng",
+     "trà đào cam sá",
+     "bánh mì bơ tói",
+     "tiên tha",
+     "tng cng"
+    ],
+    "bill01_nghieng.jpg": [
+     "cà phê môc lan",
+     "cà phê sa đá",
+     "nguyn vǎn cù tp",
+     "hóa don bán hàng",
+     "trà đào cam sá",
+     "bánh mì bo tòi",
+     "tiên tha",
+     "tng cng"
+    ],
+    "bill01_loa.jpg": [
+     "cà phê môc lan",
+     "cà phê sa đá",
+     "nguyn vǎn tp hcm",
+     "hóa don bán hàng",
+     "trà đào cam sá",
+     "bánh mì bo tói",
+     "tiên tha",
+     "tng cng"
+    ],
+    "bill01_toi.jpg": [
+     "cà phê môc lan",
+     "cà phê sa đá",
+     "nguyn vǎn tp hcm",
+     "hóa don bán hàng",
+     "trà đào cam sá",
+     "bánh mì bo tói",
+     "tiên khách đua",
+     "tiên tha"
+    ],
+    "bill02_thang.jpg": [
+     "li phưng bn nghé",
+     "hn gp li",
+     "siêu thi mini hoa",
+     "sa tươi không đưòng",
+     "mì gói hào hng",
+     "tng tiên hàng",
+     "lê li",
+     "qun tp hcm"
+    ],
+    "bill02_nghieng.jpg": [
+     "li phưng bn nghé",
+     "hn gp li",
+     "siêu thi mini hoa",
+     "sa tươi không đưòng",
+     "mì gói hào hng",
+     "tng tiên hàng",
+     "lê li",
+     "trúng gà hp"
+    ],
+    "bill02_mo.jpg": [
+     "li phuàng bén nghé",
+     "hęn gǎp li",
+     "siêu thi mini hoa",
+     "sūa tugi không đuàng",
+     "tóng tièn hàng",
+     "lê li",
+     "migói hào hang",
+     "trúng gà hp"
+    ],
+    "bill02_xa.jpg": [
+     "li phưòng bén nghé",
+     "hęn gǎp li",
+     "siêu thi mini hoa",
+     "sǔa tươi không đưng",
+     "mì gói hào hng",
+     "tóng tièn hàng",
+     "lê li",
+     "trúng gà hōp"
+    ],
+    "bill03_thang.jpg": [
+     "quán com tãm cô",
+     "cơm tâm sưòn bì",
+     "đin biên phú",
+     "canh kh qua",
+     "hn gǎp li",
+     "tong cong",
+     "hóa đon",
+     "tp hcm"
+    ],
+    "bill03_loa.jpg": [
+     "com tm sưòn bì",
+     "com tãm cô ba",
+     "đin biên phú",
+     "canh kh qua",
+     "hn gp li",
+     "quán com",
+     "tông cong",
+     "hóa don"
+    ],
+    "bill03_toi.jpg": [
+     "com tm sưn bì",
+     "com tâm cô ba",
+     "đin biên phú",
+     "canh kh qua",
+     "hn gǎp li",
+     "quán com",
+     "tng công",
+     "hóa don"
+    ],
+    "bill03_mo.jpg": [
+     "quán com tám cô",
+     "comtám suòn bì chà",
+     "diên biên phú",
+     "canh khó qua",
+     "hęn gǎp li",
+     "tóng cong",
+     "hóa don",
+     "tp hcm"
+    ]
+   }
+  }
+ },
+ "tesseract": {
+  "KeyBERT": {
+   "trung_binh": 5.3,
+   "doi_chung": 0.0,
+   "giay_moi_anh": 0.159,
+   "tu_khoa": {
+    "bill01_thang.jpg": [
+     "cà phê sữa da",
+     "phê mộc lan",
+     "trà đào cam sả",
+     "nguyễn văn cừ tp",
+     "bo toi",
+     "tién thira",
+     "moclan",
+     "banh mi"
+    ],
+    "bill01_nghieng.jpg": [
+     "sữa đá so",
+     "phê mộc van",
+     "mi bơ tòi",
+     "ca phe sữa",
+     "tra dao cam",
+     "tan hàng",
+     "nguyễn văn cu",
+     "cam on quy"
+    ],
+    "bill01_loa.jpg": [
+     "phê mộc lan",
+     "nguyễn văn cừ tp",
+     "cà phê sữa đá",
+     "trà đào cam sả",
+     "mì bơ",
+     "bánh",
+     "hoa don",
+     "tén hang"
+    ],
+    "bill01_toi.jpg": [
+     "phê mộc lan",
+     "nguyễn văn cừ tp",
+     "bo toi",
+     "tp hch",
+     "trà đào cam sa",
+     "hoa don",
+     "cà",
+     "moclan"
+    ],
+    "bill02_thang.jpg": [
+     "siêu thị mini",
+     "sữa tươi không",
+     "mini hoa sen",
+     "gà hộp",
+     "lợi phường bến nghé",
+     "quận tp hcm",
+     "nước suối",
+     "mi goi hao"
+    ],
+    "bill02_nghieng.jpg": [
+     "xin",
+     "gặp lai",
+     "as lễ lol phường",
+     "phường gến",
+     "mi gói nao",
+     "steu thị mint",
+     "suối so",
+     "hẹn"
+    ],
+    "bill02_mo.jpg": [
+     "xin cỏ",
+     "suối sceal oo",
+     "sieu thi mini",
+     "mi gói hio",
+     "sua tươi không",
+     "lợi phường bến hehe",
+     "quận tp hch",
+     "ơn và hẹn gập"
+    ],
+    "bill02_xa.jpg": [
+     "siêu thị mint",
+     "sữa tươi",
+     "tươi không đường see",
+     "lợi phường bến nghề",
+     "cg rnntetttaaasaersesennsesenece",
+     "gà hộp",
+     "quận tp hcm",
+     "gói hảo hạng"
+    ],
+    "bill03_thang.jpg": [
+     "cơm tấm sườn bì",
+     "hen gap lại",
+     "tam cô ba",
+     "bì chả",
+     "canh khổ qua",
+     "tp hcm",
+     "điện biên phủ",
+     "com tam"
+    ],
+    "bill03_loa.jpg": [
+     "tấm sườn bì chả",
+     "cơm tấm cô ba",
+     "hen gap lai",
+     "điện biên phủ",
+     "qua",
+     "canh",
+     "hcm",
+     "ban"
+    ],
+    "bill03_toi.jpg": [
+     "com tấm sườn",
+     "điện biên",
+     "tp hcm",
+     "com tam co",
+     "sườn bì",
+     "tra đá",
+     "quan",
+     "biên phủ"
+    ],
+    "bill03_mo.jpg": [
+     "canh khó qua cco",
+     "bì cha ce coo",
+     "tong cong",
+     "com tam co ba",
+     "cc tan sườn bì",
+     "tp hcm",
+     "đó ceo ccd",
+     "hen gap"
+    ]
+   }
+  },
+  "YAKE": {
+   "trung_binh": 3.75,
+   "doi_chung": 0.11,
+   "giay_moi_anh": 0.006,
+   "tu_khoa": {
+    "bill01_thang.jpg": [
+     "phê mộc lan",
+     "nguyễn văn",
+     "tién",
+     "toi",
+     "phê sữa",
+     "moclan",
+     "trà",
+     "đào"
+    ],
+    "bill01_nghieng.jpg": [
+     "phê mộc van",
+     "nguyễn văn",
+     "cam",
+     "lan",
+     "hoa đơn ban",
+     "tan"
+    ],
+    "bill01_loa.jpg": [
+     "mộc lan",
+     "phê mộc",
+     "nguyễn văn",
+     "văn cừ tp hcm",
+     "hoa",
+     "hàng",
+     "tén",
+     "fen"
+    ],
+    "bill01_toi.jpg": [
+     "phê mộc lan",
+     "nguyễn văn",
+     "văn cừ tp hch",
+     "tiên",
+     "hoa",
+     "toi",
+     "moclan",
+     "don"
+    ],
+    "bill02_thang.jpg": [
+     "siêu thị mini hoa",
+     "hoa sen",
+     "hang",
+     "phường bến nghé",
+     "lợi phường",
+     "quận"
+    ],
+    "bill02_nghieng.jpg": [
+     "steu thị mint hoa",
+     "hoa sen",
+     "tươi khong đường",
+     "xiền",
+     "lol phường gến"
+    ],
+    "bill02_mo.jpg": [
+     "thi mini hoa sen",
+     "sieu thi",
+     "lợi phường bến hehe"
+    ],
+    "bill02_xa.jpg": [
+     "siêu thị mint hoa",
+     "hoa sen",
+     "nghề",
+     "quận",
+     "eea",
+     "sữa",
+     "see",
+     "hạng"
+    ],
+    "bill03_thang.jpg": [
+     "quan com tam",
+     "điện biên phủ",
+     "chả",
+     "canh",
+     "qua",
+     "trà",
+     "lại",
+     "cơm"
+    ],
+    "bill03_loa.jpg": [
+     "điện biên phủ",
+     "quán cơm tấm",
+     "ban",
+     "tấm sườn bì chả",
+     "canh",
+     "qua",
+     "trà"
+    ],
+    "bill03_toi.jpg": [
+     "điện biên phủ",
+     "quan com tam",
+     "tấm sườn bì cha",
+     "com tấm",
+     "canh khổ qua"
+    ],
+    "bill03_mo.jpg": [
+     "quan com tam",
+     "điện biển phu",
+     "hcm",
+     "hóa",
+     "don",
+     "neay",
+     "coo",
+     "canh"
+    ]
+   }
+  },
+  "RAKE": {
+   "trung_binh": 4.59,
+   "doi_chung": 0.0,
+   "giay_moi_anh": 0.001,
+   "tu_khoa": {
+    "bill01_thang.jpg": [
+     "trà đào cam sả",
+     "cà phê sữa da",
+     "banh mi bo toi",
+     "cà phê mộc lan",
+     "tién thira",
+     "moclan"
+    ],
+    "bill01_nghieng.jpg": [
+     "tan hàng gia ien",
+     "hoa đơn ban hang",
+     "gánh mi bơ tòi",
+     "ca phê mộc van",
+     "rang cone",
+     "quy vhách",
+     "khach dua",
+     "pĩ"
+    ],
+    "bill01_loa.jpg": [
+     "trà đào cam sả",
+     "hoa don ban hàng",
+     "cà phê sữa đá",
+     "bánh mì bơ tỏi",
+     "cà phê mộc lan",
+     "tén hang fen",
+     "tiên",
+     "so"
+    ],
+    "bill01_toi.jpg": [
+     "trà đào cam sa",
+     "hoa don ban hang",
+     "cà phê sữa đá",
+     "banh mi bo toi",
+     "cà phê mộc lan",
+     "tiên thừa",
+     "moclan"
+    ],
+    "bill02_thang.jpg": [
+     "sữa tươi không đường",
+     "mi goi hao hang",
+     "trứng gà hộp",
+     "quận tp hcm",
+     "tra lai",
+     "tién mat",
+     "nước suối",
+     "phieu"
+    ],
+    "bill02_nghieng.jpg": [
+     "sữa tươi khong đường",
+     "mi gói nao nane",
+     "trứng gà hop",
+     "nước suối so",
+     "hẹn gặp lai",
+     "tổng xiền hàn",
+     "xiền mat",
+     "xin cảm"
+    ],
+    "bill02_mo.jpg": [
+     "hyde suối sceal oo",
+     "xin cỏ ơn",
+     "trứng ga hộp",
+     "quận tp hch",
+     "hẹn gập lại",
+     "gian pis",
+     "cóoo",
+     "cst"
+    ],
+    "bill02_xa.jpg": [
+     "mi gói hảo hạng",
+     "trứng gà hộp",
+     "quận tp hcm",
+     "nước suối seam",
+     "fone cg rnntetttaaasaersesennsesenece",
+     "eea"
+    ],
+    "bill03_thang.jpg": [
+     "điện biên phủ",
+     "hen gap lại",
+     "canh khổ qua",
+     "trà đá",
+     "tp hcm"
+    ],
+    "bill03_loa.jpg": [
+     "điện biên phủ",
+     "hen gap lai",
+     "canh khổ qua",
+     "trà đá",
+     "tp hcm",
+     "ban"
+    ],
+    "bill03_toi.jpg": [
+     "điện biên phủ",
+     "canh khổ qua",
+     "tra đá",
+     "tp hcm",
+     "tong cộng"
+    ],
+    "bill03_mo.jpg": [
+     "trà đó ceo ccd",
+     "canh khó qua cco",
+     "điện biển phu",
+     "tp hcm",
+     "tong cong",
+     "hóa don",
+     "so",
+     "neay"
+    ]
+   }
+  },
+  "TF-IDF": {
+   "trung_binh": 3.68,
+   "doi_chung": 0.0,
+   "giay_moi_anh": 0.002,
+   "tu_khoa": {
+    "bill01_thang.jpg": [
+     "tién",
+     "lan",
+     "moclan",
+     "thira",
+     "cà phê",
+     "phê mộc",
+     "phê sữa da",
+     "banh mi bo toi"
+    ],
+    "bill01_nghieng.jpg": [
+     "moclan",
+     "ngay",
+     "lan",
+     "pĩ",
+     "cam",
+     "khach dua",
+     "rang cone",
+     "ca"
+    ],
+    "bill01_loa.jpg": [
+     "lan",
+     "moclan",
+     "tiên",
+     "so",
+     "cà phê",
+     "tén hang fen",
+     "phê mộc",
+     "phê sữa đá"
+    ],
+    "bill01_toi.jpg": [
+     "tiên",
+     "lan",
+     "moclan",
+     "thừa",
+     "cà phê",
+     "phê mộc",
+     "phê sữa đá",
+     "hoa don ban hang"
+    ],
+    "bill02_thang.jpg": [
+     "hang",
+     "phieu",
+     "nước suối",
+     "tién mat",
+     "tra lai",
+     "trứng gà hộp",
+     "quận tp hcm",
+     "mi goi hao"
+    ],
+    "bill02_nghieng.jpg": [
+     "phieu",
+     "quận",
+     "hcm",
+     "oo",
+     "qe",
+     "xiền",
+     "mat",
+     "tổng"
+    ],
+    "bill02_mo.jpg": [
+     "co",
+     "cóoo",
+     "cst",
+     "gian pis",
+     "trứng ga hộp",
+     "quận tp hch",
+     "hyde suối sceal oo",
+     "sua tươi không đường"
+    ],
+    "bill02_xa.jpg": [
+     "eea",
+     "fone cg rnntetttaaasaersesennsesenece",
+     "nước suối seam",
+     "trứng gà hộp",
+     "quận tp hcm",
+     "mi gói hảo hạng",
+     "sữa tươi không đường",
+     "lợi phường bến nghề"
+    ],
+    "bill03_thang.jpg": [
+     "tp hcm",
+     "trà đá",
+     "điện biên phủ",
+     "canh khổ qua",
+     "hen gap lại",
+     "cơm tấm sườn bì",
+     "quan com tam cô",
+     "bì chả"
+    ],
+    "bill03_loa.jpg": [
+     "ban",
+     "tp hcm",
+     "trà đá",
+     "cơm tấm",
+     "điện biên phủ",
+     "canh khổ qua",
+     "hen gap lai",
+     "tấm sườn bì chả"
+    ],
+    "bill03_toi.jpg": [
+     "tong cộng",
+     "tp hcm",
+     "tra đá",
+     "com",
+     "điện biên phủ",
+     "canh khổ qua",
+     "tấm sườn bì cha",
+     "tam co ba"
+    ],
+    "bill03_mo.jpg": [
+     "neay",
+     "bon",
+     "ccô",
+     "so",
+     "tong cong",
+     "hóa don",
+     "tp hcm",
+     "điện biển phu"
+    ]
+   }
+  },
+  "TextRank": {
+   "trung_binh": 6.39,
+   "doi_chung": 0.0,
+   "giay_moi_anh": 0.001,
+   "tu_khoa": {
+    "bill01_thang.jpg": [
+     "cà phê mộc lan",
+     "cà phê sữa da",
+     "nguyễn văn cừ tp",
+     "trà đào cam sả",
+     "banh mi bo toi",
+     "tién thira",
+     "tp hcm",
+     "moclan"
+    ],
+    "bill01_nghieng.jpg": [
+     "dao cam as as",
+     "ca phe sữa đá",
+     "nguyễn văn cu tp",
+     "ca phê mộc van",
+     "hoa đơn ban hang",
+     "tan hàng gia ien",
+     "gánh mi bơ tòi",
+     "cam on quy vhách"
+    ],
+    "bill01_loa.jpg": [
+     "cà phê mộc lan",
+     "cà phê sữa đá",
+     "nguyễn văn cừ tp",
+     "hoa don ban hàng",
+     "trà đào cam sả",
+     "bánh mì bơ tỏi",
+     "tén hang fen",
+     "tp hcm"
+    ],
+    "bill01_toi.jpg": [
+     "cà phê mộc lan",
+     "cà phê sữa đá",
+     "nguyễn văn cừ tp",
+     "hoa don ban hang",
+     "trà đào cam sa",
+     "banh mi bo toi",
+     "tiên thừa",
+     "tp hch"
+    ],
+    "bill02_thang.jpg": [
+     "lợi phường bến nghé",
+     "siêu thị mini hoa",
+     "sữa tươi không đường",
+     "mi goi hao hang",
+     "trứng gà hộp",
+     "quận tp hcm",
+     "nước suối",
+     "tién mat"
+    ],
+    "bill02_nghieng.jpg": [
+     "lễ lol phường gến",
+     "steu thị mint hoa",
+     "sữa tươi khong đường",
+     "mi gói nao nane",
+     "tổng xiền hàn",
+     "hẹn gặp lai",
+     "nước suối so",
+     "trứng gà hop"
+    ],
+    "bill02_mo.jpg": [
+     "sua tươi không đường",
+     "lợi phường bến hehe",
+     "sieu thi mini hoa",
+     "mi gói hio hạng",
+     "hyde suối sceal oo",
+     "ơn và hẹn gập",
+     "trứng ga hộp",
+     "quận tp hch"
+    ],
+    "bill02_xa.jpg": [
+     "sữa tươi không đường",
+     "lợi phường bến nghề",
+     "siêu thị mint hoa",
+     "mi gói hảo hạng",
+     "fone cg rnntetttaaasaersesennsesenece",
+     "nước suối seam",
+     "trứng gà hộp",
+     "quận tp hcm"
+    ],
+    "bill03_thang.jpg": [
+     "quan com tam cô",
+     "cơm tấm sườn bì",
+     "điện biên phủ",
+     "canh khổ qua",
+     "hen gap lại",
+     "tp hcm",
+     "trà đá",
+     "bì chả"
+    ],
+    "bill03_loa.jpg": [
+     "cơm tấm sườn bì",
+     "cơm tấm cô",
+     "điện biên phủ",
+     "canh khổ qua",
+     "hen gap lai",
+     "tp hcm",
+     "trà đá",
+     "quán cơm"
+    ],
+    "bill03_toi.jpg": [
+     "com tấm sườn bì",
+     "com tam co ba",
+     "điện biên phủ",
+     "canh khổ qua",
+     "quan com",
+     "tong cộng",
+     "tp hcm",
+     "tra đá"
+    ],
+    "bill03_mo.jpg": [
+     "tan sườn bì cha",
+     "gap lại quy khách",
+     "quan com tam co",
+     "canh khó qua cco",
+     "trà đó ceo ccd",
+     "điện biển phu",
+     "cha ce coo",
+     "tong cong"
+    ]
+   }
+  }
+ },
+ "vietocr": {
+  "KeyBERT": {
+   "trung_binh": 6.87,
+   "doi_chung": 0.09,
+   "giay_moi_anh": 0.121,
+   "tu_khoa": {
+    "bill01_thang.jpg": [
+     "cà phê mộc lan",
+     "cà phê sữa đá",
+     "mì bơ",
+     "trà đào cam sả",
+     "nguyễn văn cừ tp",
+     "bánh mì",
+     "tỏi"
+    ],
+    "bill01_nghieng.jpg": [
+     "ca phê mộc lan",
+     "cà phê sữa đá",
+     "mì bơ",
+     "trà đào cam sả",
+     "nguyễn văn cừ tp",
+     "bánh mì",
+     "tỏi",
+     "giá"
+    ],
+    "bill01_loa.jpg": [
+     "cà phê mộc lan",
+     "cà phê sữa đá",
+     "mì bơ",
+     "trà đào",
+     "nguyễn văn cừ tp",
+     "bánh mì",
+     "đào cam sả",
+     "tỏi"
+    ],
+    "bill01_toi.jpg": [
+     "cà phê mộc lan",
+     "cà phê sữa đá",
+     "mì bơ",
+     "trà đào cam sả",
+     "bánh mì",
+     "nguyễn văn cừ",
+     "tỏi"
+    ],
+    "bill02_thang.jpg": [
+     "siêu thị mini",
+     "sữa tươi không",
+     "gà hộp",
+     "mì gói hảo hạng",
+     "lợi phường bến nghé",
+     "mini hoa",
+     "quận tp hcm",
+     "nước suối"
+    ],
+    "bill02_nghieng.jpg": [
+     "siêu thị mini",
+     "sữa tươi không",
+     "gà hộp",
+     "lợi phường bến nghé",
+     "gói",
+     "nước suối",
+     "quận tp hcm",
+     "đường"
+    ],
+    "bill02_mo.jpg": [
+     "siêu thị mini",
+     "mì gói phảo",
+     "lê lợi phường",
+     "sữa tươi không",
+     "suối seeml",
+     "quận tp hcm",
+     "mini hoa",
+     "gà"
+    ],
+    "bill02_xa.jpg": [
+     "siêu thị mini",
+     "sữa tươi không",
+     "mini hoa sen",
+     "trứng ngà hộp",
+     "lê lợi phường bến",
+     "gói",
+     "nước suối",
+     "quận"
+    ],
+    "bill03_thang.jpg": [
+     "cơm tấm cô ba",
+     "quán",
+     "sườn bi chả",
+     "tấm sườn",
+     "canh khổ qua",
+     "biên phủ",
+     "trà",
+     "hcm"
+    ],
+    "bill03_loa.jpg": [
+     "cơm tấm cô ba",
+     "cơm tấm sườn bì",
+     "quán",
+     "bì chả",
+     "biên phủ",
+     "canh khổ qua",
+     "trà",
+     "hcm"
+    ],
+    "bill03_toi.jpg": [
+     "cơm tấm cô ba",
+     "cơm tấm sườn bì",
+     "canh khố qua",
+     "quán",
+     "bì chả",
+     "biên phủ",
+     "tp hcm",
+     "trà"
+    ],
+    "bill03_mo.jpg": [
+     "cơm tấm cô ba",
+     "cơm tấm sườn bì",
+     "quán",
+     "bì chả",
+     "biên phủ",
+     "canh khổ qua",
+     "tp hcm",
+     "trà"
+    ]
+   }
+  },
+  "YAKE": {
+   "trung_binh": 4.06,
+   "doi_chung": 0.44,
+   "giay_moi_anh": 0.003,
+   "tu_khoa": {
+    "bill01_thang.jpg": [
+     "phê mộc lan",
+     "nguyễn văn",
+     "phê sữa",
+     "moclan",
+     "trà",
+     "đào",
+     "cam",
+     "bánh"
+    ],
+    "bill01_nghieng.jpg": [
+     "phê mộc lan",
+     "nguyễn văn",
+     "giá",
+     "moclan",
+     "sữa",
+     "trà",
+     "đào",
+     "cam"
+    ],
+    "bill01_loa.jpg": [
+     "phê mộc lan",
+     "nguyễn văn",
+     "phê sữa",
+     "moclan",
+     "trà",
+     "đào",
+     "cam"
+    ],
+    "bill01_toi.jpg": [
+     "phê mộc lan",
+     "nguyễn văn",
+     "phê sữa",
+     "moclan",
+     "trà",
+     "đào",
+     "cam",
+     "bánh"
+    ],
+    "bill02_thang.jpg": [
+     "siêu thị mini hoa",
+     "hoa sen",
+     "nghé",
+     "quận",
+     "ses",
+     "sữa",
+     "đường",
+     "hạng"
+    ],
+    "bill02_nghieng.jpg": [
+     "siêu thị mini hoa",
+     "hoa sen",
+     "nghé",
+     "quận",
+     "hcm",
+     "sữa",
+     "đường",
+     "hạng"
+    ],
+    "bill02_mo.jpg": [
+     "thị mini hoa sen",
+     "siêu thị",
+     "eee",
+     "lợi phường bến nghé"
+    ],
+    "bill02_xa.jpg": [
+     "siêu thị mini hoa",
+     "hoa sen",
+     "hcm",
+     "sữa",
+     "đường",
+     "hạng",
+     "nước",
+     "lợi"
+    ],
+    "bill03_thang.jpg": [
+     "điện biên phủ",
+     "quán cơm tấm",
+     "hcm",
+     "chả",
+     "tấm sườn",
+     "canh",
+     "qua",
+     "trà"
+    ],
+    "bill03_loa.jpg": [
+     "điện biên phủ",
+     "quán cơm tấm",
+     "hcm",
+     "chả",
+     "tấm sườn",
+     "canh",
+     "qua",
+     "trà"
+    ],
+    "bill03_toi.jpg": [
+     "điện biên phủ",
+     "quán cơm tấm",
+     "hcm",
+     "chả",
+     "tấm sườn",
+     "canh",
+     "qua",
+     "trà"
+    ],
+    "bill03_mo.jpg": [
+     "điện biên phủ",
+     "quán cơm tấm",
+     "eee",
+     "hcm",
+     "canh",
+     "tấm sườn",
+     "trà",
+     "khổ"
+    ]
+   }
+  },
+  "RAKE": {
+   "trung_binh": 5.94,
+   "doi_chung": 0.0,
+   "giay_moi_anh": 0.0,
+   "tu_khoa": {
+    "bill01_thang.jpg": [
+     "trà đào cam sả",
+     "cà phê sữa đá",
+     "bánh mì bơ tỏi",
+     "cà phê mộc lan",
+     "moclan",
+     "hdo"
+    ],
+    "bill01_nghieng.jpg": [
+     "trà đào cam sả",
+     "cà phê sữa đá",
+     "bánh mì bơ tỏi",
+     "ca phê mộc lan",
+     "moclan",
+     "hdo",
+     "giá"
+    ],
+    "bill01_loa.jpg": [
+     "trà đào cam sả",
+     "cà phê sữa đá",
+     "bánh mì bơ tỏi",
+     "cà phê mộc lan",
+     "tiên",
+     "moclan",
+     "hdo"
+    ],
+    "bill01_toi.jpg": [
+     "trà đào cam sả",
+     "cà phê sữa đá",
+     "bánh mì bơ tỏi",
+     "cà phê mộc lan",
+     "nguyễn văn cừ",
+     "tp hcm",
+     "moclan",
+     "hdo"
+    ],
+    "bill02_thang.jpg": [
+     "sữa tươi không đường",
+     "mì gói hảo hạng",
+     "trứng gà hộp",
+     "quận tp hcm",
+     "nước suối",
+     "zz",
+     "ses"
+    ],
+    "bill02_nghieng.jpg": [
+     "sữa tươi không đường",
+     "mì gói hảo hạng",
+     "trứng gà hộp",
+     "quận tp hcm",
+     "nước suối"
+    ],
+    "bill02_mo.jpg": [
+     "sữa tươi không đường",
+     "mì gói phảo hạng",
+     "trứng gà hộp",
+     "quận tp hcm",
+     "nước suối seeml",
+     "giám giá",
+     "nood",
+     "eee"
+    ],
+    "bill02_xa.jpg": [
+     "sữa tươi không đường",
+     "mì gói hảo hạng",
+     "trứng ngà hộp",
+     "nước suối",
+     "quận",
+     "hcm"
+    ],
+    "bill03_thang.jpg": [
+     "điện biên phủ",
+     "canh khổ qua",
+     "trà đá",
+     "tp hcm"
+    ],
+    "bill03_loa.jpg": [
+     "điện biên phủ",
+     "canh khổ qua",
+     "trà đá",
+     "tp hcm"
+    ],
+    "bill03_toi.jpg": [
+     "điện biên phủ",
+     "canh khố qua",
+     "trà đá",
+     "tp hcm"
+    ],
+    "bill03_mo.jpg": [
+     "điện biên phủ",
+     "canh khổ qua",
+     "trà đá",
+     "tp hcm",
+     "eee"
+    ]
+   }
+  },
+  "TF-IDF": {
+   "trung_binh": 6.04,
+   "doi_chung": 0.09,
+   "giay_moi_anh": 0.003,
+   "tu_khoa": {
+    "bill01_thang.jpg": [
+     "lan",
+     "moclan",
+     "hdo",
+     "cà phê",
+     "phê mộc",
+     "phê sữa đá",
+     "bánh mì bơ tỏi",
+     "trà đào cam sả"
+    ],
+    "bill01_nghieng.jpg": [
+     "lan",
+     "moclan",
+     "giá",
+     "hdo",
+     "phê",
+     "mộc",
+     "ca",
+     "sữa đá"
+    ],
+    "bill01_loa.jpg": [
+     "lan",
+     "moclan",
+     "tiên",
+     "hdo",
+     "cà phê",
+     "phê mộc",
+     "phê sữa đá",
+     "bánh mì bơ tỏi"
+    ],
+    "bill01_toi.jpg": [
+     "lan",
+     "moclan",
+     "hdo",
+     "tp hcm",
+     "cà phê",
+     "nguyễn văn cừ",
+     "phê mộc",
+     "phê sữa đá"
+    ],
+    "bill02_thang.jpg": [
+     "ses",
+     "zz",
+     "nước suối",
+     "trứng gà hộp",
+     "quận tp hcm",
+     "sữa tươi không đường",
+     "mì gói hảo hạng",
+     "lợi phường bến nghé"
+    ],
+    "bill02_nghieng.jpg": [
+     "nước suối",
+     "trứng gà hộp",
+     "quận tp hcm",
+     "sữa tươi không đường",
+     "mì gói hảo hạng",
+     "lợi phường bến nghé",
+     "siêu thị mini hoa",
+     "hoa sen"
+    ],
+    "bill02_mo.jpg": [
+     "eee",
+     "ee",
+     "nood",
+     "giám giá",
+     "nước suối seeml",
+     "trứng gà hộp",
+     "quận tp hcm",
+     "sữa tươi không đường"
+    ],
+    "bill02_xa.jpg": [
+     "quận",
+     "hcm",
+     "nước suối",
+     "trứng ngà hộp",
+     "sữa tươi không đường",
+     "mì gói hảo hạng",
+     "lợi phường bến nghé",
+     "siêu thị mini hoa"
+    ],
+    "bill03_thang.jpg": [
+     "tp hcm",
+     "trà đá",
+     "cơm tấm",
+     "điện biên phủ",
+     "canh khổ qua",
+     "tấm sườn bi chả",
+     "tấm cô ba",
+     "quán cơm"
+    ],
+    "bill03_loa.jpg": [
+     "tp hcm",
+     "trà đá",
+     "cơm tấm",
+     "điện biên phủ",
+     "canh khổ qua",
+     "tấm sườn bì chả",
+     "tấm cô ba",
+     "quán cơm"
+    ],
+    "bill03_toi.jpg": [
+     "tp hcm",
+     "trà đá",
+     "cơm tấm",
+     "điện biên phủ",
+     "canh khố qua",
+     "tấm sườn bì chả",
+     "tấm cô ba",
+     "quán cơm"
+    ],
+    "bill03_mo.jpg": [
+     "eee",
+     "tp hcm",
+     "trà đá",
+     "cơm tấm",
+     "điện biên phủ",
+     "canh khổ qua",
+     "tấm sườn bì chả",
+     "tấm cô ba"
+    ]
+   }
+  },
+  "TextRank": {
+   "trung_binh": 7.28,
+   "doi_chung": 0.0,
+   "giay_moi_anh": 0.002,
+   "tu_khoa": {
+    "bill01_thang.jpg": [
+     "cà phê mộc lan",
+     "cà phê sữa đá",
+     "nguyễn văn cừ tp",
+     "trà đào cam sả",
+     "bánh mì bơ tỏi",
+     "tp hcm",
+     "moclan",
+     "hdo"
+    ],
+    "bill01_nghieng.jpg": [
+     "ca phê mộc lan",
+     "cà phê sữa đá",
+     "nguyễn văn cừ tp",
+     "trà đào cam sả",
+     "bánh mì bơ tỏi",
+     "tp hcm",
+     "moclan",
+     "hdo"
+    ],
+    "bill01_loa.jpg": [
+     "cà phê mộc lan",
+     "cà phê sữa đá",
+     "nguyễn văn cừ tp",
+     "trà đào cam sả",
+     "bánh mì bơ tỏi",
+     "tp hcm",
+     "moclan",
+     "tiên"
+    ],
+    "bill01_toi.jpg": [
+     "cà phê mộc lan",
+     "cà phê sữa đá",
+     "trà đào cam sả",
+     "bánh mì bơ tỏi",
+     "nguyễn văn cừ",
+     "tp hcm",
+     "moclan",
+     "hdo"
+    ],
+    "bill02_thang.jpg": [
+     "lợi phường bến nghé",
+     "siêu thị mini hoa",
+     "sữa tươi không đường",
+     "mì gói hảo hạng",
+     "trứng gà hộp",
+     "quận tp hcm",
+     "nước suối",
+     "hoa sen"
+    ],
+    "bill02_nghieng.jpg": [
+     "lợi phường bến nghé",
+     "siêu thị mini hoa",
+     "sữa tươi không đường",
+     "mì gói hảo hạng",
+     "trứng gà hộp",
+     "quận tp hcm",
+     "nước suối",
+     "hoa sen"
+    ],
+    "bill02_mo.jpg": [
+     "lợi phường bến nghé",
+     "siêu thị mini hoa",
+     "sữa tươi không đường",
+     "mì gói phảo hạng",
+     "nước suối seeml",
+     "trứng gà hộp",
+     "quận tp hcm",
+     "giám giá"
+    ],
+    "bill02_xa.jpg": [
+     "lợi phường bến nghé",
+     "siêu thị mini hoa",
+     "sữa tươi không đường",
+     "mì gói hảo hạng",
+     "trứng ngà hộp",
+     "nước suối",
+     "hoa sen",
+     "lê lợi"
+    ],
+    "bill03_thang.jpg": [
+     "cơm tấm sườn bi",
+     "cơm tấm cô",
+     "điện biên phủ",
+     "canh khổ qua",
+     "tp hcm",
+     "trà đá",
+     "quán cơm",
+     "bi chả"
+    ],
+    "bill03_loa.jpg": [
+     "cơm tấm sườn bì",
+     "cơm tấm cô",
+     "điện biên phủ",
+     "canh khổ qua",
+     "tp hcm",
+     "trà đá",
+     "quán cơm",
+     "bì chả"
+    ],
+    "bill03_toi.jpg": [
+     "cơm tấm sườn bì",
+     "cơm tấm cô",
+     "điện biên phủ",
+     "canh khố qua",
+     "tp hcm",
+     "trà đá",
+     "quán cơm",
+     "bì chả"
+    ],
+    "bill03_mo.jpg": [
+     "cơm tấm sườn bì",
+     "cơm tấm cô",
+     "điện biên phủ",
+     "canh khổ qua",
+     "tp hcm",
+     "trà đá",
+     "quán cơm",
+     "bì chả"
+    ]
+   }
+  }
+ }
+}

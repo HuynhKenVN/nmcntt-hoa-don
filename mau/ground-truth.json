@@ -1,0 +1,186 @@
+{
+  "bill01_thang.jpg": {
+    "obj": "bill01",
+    "cond": "thang",
+    "ten_cua_hang": "CÀ PHÊ MỘC LAN",
+    "dia_chi": "123 Nguyễn Văn Cừ, P.4, Q.5, TP.HCM",
+    "ngay": "12/11/2026",
+    "gio": "14:35",
+    "so_hoa_don": "HD001234",
+    "tong_tien": "125.000",
+    "mon_hang": [
+      "Cà phê sữa đá",
+      "Trà đào cam sả",
+      "Bánh mì bơ tỏi"
+    ]
+  },
+  "bill01_nghieng.jpg": {
+    "obj": "bill01",
+    "cond": "nghieng",
+    "ten_cua_hang": "CÀ PHÊ MỘC LAN",
+    "dia_chi": "123 Nguyễn Văn Cừ, P.4, Q.5, TP.HCM",
+    "ngay": "12/11/2026",
+    "gio": "14:35",
+    "so_hoa_don": "HD001234",
+    "tong_tien": "125.000",
+    "mon_hang": [
+      "Cà phê sữa đá",
+      "Trà đào cam sả",
+      "Bánh mì bơ tỏi"
+    ]
+  },
+  "bill01_loa.jpg": {
+    "obj": "bill01",
+    "cond": "loa",
+    "ten_cua_hang": "CÀ PHÊ MỘC LAN",
+    "dia_chi": "123 Nguyễn Văn Cừ, P.4, Q.5, TP.HCM",
+    "ngay": "12/11/2026",
+    "gio": "14:35",
+    "so_hoa_don": "HD001234",
+    "tong_tien": "125.000",
+    "mon_hang": [
+      "Cà phê sữa đá",
+      "Trà đào cam sả",
+      "Bánh mì bơ tỏi"
+    ]
+  },
+  "bill01_toi.jpg": {
+    "obj": "bill01",
+    "cond": "toi",
+    "ten_cua_hang": "CÀ PHÊ MỘC LAN",
+    "dia_chi": "123 Nguyễn Văn Cừ, P.4, Q.5, TP.HCM",
+    "ngay": "12/11/2026",
+    "gio": "14:35",
+    "so_hoa_don": "HD001234",
+    "tong_tien": "125.000",
+    "mon_hang": [
+      "Cà phê sữa đá",
+      "Trà đào cam sả",
+      "Bánh mì bơ tỏi"
+    ]
+  },
+  "bill02_thang.jpg": {
+    "obj": "bill02",
+    "cond": "thang",
+    "ten_cua_hang": "SIÊU THỊ MINI HOA SEN",
+    "dia_chi": "45 Lê Lợi, Phường Bến Nghé, Quận 1, TP.HCM",
+    "ngay": "05/10/2026",
+    "gio": "09:12",
+    "so_hoa_don": "0007421",
+    "tong_tien": "130.000",
+    "mon_hang": [
+      "Sữa tươi không đường",
+      "Mì gói hảo hạng",
+      "Nước suối 500ml",
+      "Trứng gà hộp"
+    ]
+  },
+  "bill02_nghieng.jpg": {
+    "obj": "bill02",
+    "cond": "nghieng",
+    "ten_cua_hang": "SIÊU THỊ MINI HOA SEN",
+    "dia_chi": "45 Lê Lợi, Phường Bến Nghé, Quận 1, TP.HCM",
+    "ngay": "05/10/2026",
+    "gio": "09:12",
+    "so_hoa_don": "0007421",
+    "tong_tien": "130.000",
+    "mon_hang": [
+      "Sữa tươi không đường",
+      "Mì gói hảo hạng",
+      "Nước suối 500ml",
+      "Trứng gà hộp"
+    ]
+  },
+  "bill02_mo.jpg": {
+    "obj": "bill02",
+    "cond": "mo",
+    "ten_cua_hang": "SIÊU THỊ MINI HOA SEN",
+    "dia_chi": "45 Lê Lợi, Phường Bến Nghé, Quận 1, TP.HCM",
+    "ngay": "05/10/2026",
+    "gio": "09:12",
+    "so_hoa_don": "0007421",
+    "tong_tien": "130.000",
+    "mon_hang": [
+      "Sữa tươi không đường",
+      "Mì gói hảo hạng",
+      "Nước suối 500ml",
+      "Trứng gà hộp"
+    ]
+  },
+  "bill02_xa.jpg": {
+    "obj": "bill02",
+    "cond": "xa",
+    "ten_cua_hang": "SIÊU THỊ MINI HOA SEN",
+    "dia_chi": "45 Lê Lợi, Phường Bến Nghé, Quận 1, TP.HCM",
+    "ngay": "05/10/2026",
+    "gio": "09:12",
+    "so_hoa_don": "0007421",
+    "tong_tien": "130.000",
+    "mon_hang": [
+      "Sữa tươi không đường",
+      "Mì gói hảo hạng",
+      "Nước suối 500ml",
+      "Trứng gà hộp"
+    ]
+  },
+  "bill03_thang.jpg": {
+    "obj": "bill03",
+    "cond": "thang",
+    "ten_cua_hang": "QUÁN CƠM TẤM CÔ BA",
+    "dia_chi": "210 Điện Biên Phủ, P.7, Q.3, TP.HCM",
+    "ngay": "28/09/2026",
+    "gio": "12:05",
+    "so_hoa_don": "000358",
+    "tong_tien": "136.000",
+    "mon_hang": [
+      "Cơm tấm sườn bì chả",
+      "Canh khổ qua",
+      "Trà đá"
+    ]
+  },
+  "bill03_loa.jpg": {
+    "obj": "bill03",
+    "cond": "loa",
+    "ten_cua_hang": "QUÁN CƠM TẤM CÔ BA",
+    "dia_chi": "210 Điện Biên Phủ, P.7, Q.3, TP.HCM",
+    "ngay": "28/09/2026",
+    "gio": "12:05",
+    "so_hoa_don": "000358",
+    "tong_tien": "136.000",
+    "mon_hang": [
+      "Cơm tấm sườn bì chả",
+      "Canh khổ qua",
+      "Trà đá"
+    ]
+  },
+  "bill03_toi.jpg": {
+    "obj": "bill03",
+    "cond": "toi",
+    "ten_cua_hang": "QUÁN CƠM TẤM CÔ BA",
+    "dia_chi": "210 Điện Biên Phủ, P.7, Q.3, TP.HCM",
+    "ngay": "28/09/2026",
+    "gio": "12:05",
+    "so_hoa_don": "000358",
+    "tong_tien": "136.000",
+    "mon_hang": [
+      "Cơm tấm sườn bì chả",
+      "Canh khổ qua",
+      "Trà đá"
+    ]
+  },
+  "bill03_mo.jpg": {
+    "obj": "bill03",
+    "cond": "mo",
+    "ten_cua_hang": "QUÁN CƠM TẤM CÔ BA",
+    "dia_chi": "210 Điện Biên Phủ, P.7, Q.3, TP.HCM",
+    "ngay": "28/09/2026",
+    "gio": "12:05",
+    "so_hoa_don": "000358",
+    "tong_tien": "136.000",
+    "mon_hang": [
+      "Cơm tấm sườn bì chả",
+      "Canh khổ qua",
+      "Trà đá"
+    ]
+  }
+}
